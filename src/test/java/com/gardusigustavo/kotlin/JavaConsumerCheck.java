@@ -8,6 +8,7 @@ class JavaConsumerCheck {
     @Test
     void javaCallsKotlin() {
         assertEquals(42, Answer.value());
+        assertEquals(42, com.gardusigustavo.packagejava.Answer.value());
         assertEquals("hello, java", InteropKt.greet("java"));
     }
 }

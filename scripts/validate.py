@@ -46,6 +46,14 @@ def main() -> int:
         if not balanced(path):
             print(f"{path}: unbalanced braces", file=sys.stderr)
             return 1
+    reused = root / "src/main/java/com/gardusigustavo/packagejava/Answer.java"
+    if not reused.is_file():
+        print(f"missing reused Java source: {reused}", file=sys.stderr)
+        return 1
+    wrapper = (root / "src/main/kotlin/com/gardusigustavo/kotlin/Answer.kt").read_text(encoding="utf-8")
+    if "JavaAnswer.value()" not in wrapper:
+        print("Kotlin Answer must delegate to the reused Java Answer", file=sys.stderr)
+        return 1
     print(f"kotlin validation ok ({len(kotlin)} kt, {len(java)} java)")
     return 0
 

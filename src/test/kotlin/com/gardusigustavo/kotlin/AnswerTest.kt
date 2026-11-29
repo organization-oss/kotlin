@@ -13,4 +13,9 @@ class AnswerTest {
     fun kotlinCallsJava() {
         assertEquals("hello, kotlin", greet("kotlin"))
     }
+
+    @Test
+    fun reusesJavaAnswer() {
+        assertEquals(42, com.gardusigustavo.packagejava.Answer.value())
+    }
 }

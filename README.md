@@ -1,14 +1,15 @@
 # kotlin
 
-Kotlin/JVM reference package: an equivalent translation of the Java `Answer`
-surface, plus a small mixed-source interop path.
+Kotlin/JVM reference package: a superset of the Java `Answer` surface. It
+reuses the Java implementation and adds Kotlin conveniences and bidirectional
+interop.
 
 ## Layout
 
 | Path | Holds |
 | --- | --- |
-| `src/main/kotlin/` | Kotlin library |
-| `src/main/java/` | Java helper reused by Kotlin |
+| `src/main/kotlin/` | Kotlin library and wrapper |
+| `src/main/java/` | Java `Answer` source reused from the Java repo, plus a Java greeter |
 | `src/test/kotlin/` | Kotlin tests, including Kotlin calling Java |
 | `src/test/java/` | Java test calling Kotlin |
 | `pom.xml` | Maven build |
@@ -22,8 +23,9 @@ mvn -q test
 gradle test
 ```
 
-`Answer.value()` is the same value as the Java repository. `Interop.greet()`
-calls the Java `JavaGreeter`, and `JavaConsumerCheck` calls Kotlin from Java.
+`Answer.value()` delegates to the reused Java `Answer`. `Interop.greet()` calls
+the Java `JavaGreeter`, and `JavaConsumerCheck` calls Kotlin from Java. The Java
+repository never depends on Kotlin.
 
 ## Rules
 
