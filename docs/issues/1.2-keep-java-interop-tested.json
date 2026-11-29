@@ -1,0 +1,18 @@
+{
+  "rank": "1.2",
+  "title": "Keep Java interop tested",
+  "context": "Kotlin and Java share one JVM classpath.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add Kotlin-to-Java and Java-to-Kotlin tests.",
+    "expected_outcome": "Both directions stay working.",
+    "acceptance_criteria": [
+      "Kotlin calls Java",
+      "Java calls Kotlin"
+    ]
+  },
+  "attempts": []
+}

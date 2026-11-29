@@ -1,0 +1,18 @@
+{
+  "rank": "1.1",
+  "title": "Freeze the Kotlin surface",
+  "context": "The Java package already has a stable Answer surface.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Mirror Answer in Kotlin.",
+    "expected_outcome": "Kotlin consumers get the same value and shape.",
+    "acceptance_criteria": [
+      "Answer.value() returns 42",
+      "Kotlin tests cover it"
+    ]
+  },
+  "attempts": []
+}

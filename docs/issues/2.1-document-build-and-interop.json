@@ -1,0 +1,18 @@
+{
+  "rank": "2.1",
+  "title": "Document build and interop",
+  "context": "Consumers need one page for Maven, Gradle, and mixed sources.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Review docs/build.md and docs/interop.md.",
+    "expected_outcome": "A contributor can build and consume the package.",
+    "acceptance_criteria": [
+      "README links the docs",
+      "Commands are current"
+    ]
+  },
+  "attempts": []
+}
