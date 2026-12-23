@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "kotlin",
-  "organization": "gardusi-gustavo",
+  "organization": "organization-oss",
   "layer": 2,
   "kind": "library",
   "visibility": "public",
